@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenneth Reyna | Walmart Canada D94 Automation Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { font-family:'Inter',sans-serif; }
+  html { scroll-behavior:smooth; }
+  .gradient-hero { background:linear-gradient(135deg,#041e42 0%,#0053e2 60%,#0071ce 100%); }
+  .gradient-card { background:linear-gradient(135deg,#0053e2 0%,#003db3 100%); }
+  .card-hover { transition:transform .2s ease,box-shadow .2s ease; }
+  .card-hover:hover { transform:translateY(-5px); box-shadow:0 20px 40px rgba(0,83,226,.13); }
+  .tag  { background:rgba(0,83,226,.08);  color:#0053e2; border:1px solid rgba(0,83,226,.2);  padding:2px 10px; border-radius:20px; font-size:11px; font-weight:600; }
+  .tag-spark { background:rgba(255,194,32,.15); color:#7a4f00; border:1px solid rgba(255,194,32,.4); padding:2px 10px; border-radius:20px; font-size:11px; font-weight:600; }
+  .tag-red   { background:rgba(234,17,0,.08);   color:#ea1100; border:1px solid rgba(234,17,0,.2);   padding:2px 10px; border-radius:20px; font-size:11px; font-weight:600; }
+  .tag-green { background:rgba(42,135,3,.1);    color:#2a8703; border:1px solid rgba(42,135,3,.2);   padding:2px 10px; border-radius:20px; font-size:11px; font-weight:600; }
+  .stat-num { font-size:2.8rem; font-weight:900; color:#0053e2; line-height:1; }
+  .section-title { font-size:2rem; font-weight:800; color:#041e42; }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+  .fade-up { animation:fadeUp .6s ease forwards; }
+  .glow { box-shadow:0 0 30px rgba(0,83,226,.3); }
+  .badge-live { background:#2a8703;color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;letter-spacing:.5px; }
+  .claude-badge { background:linear-gradient(90deg,#7c3aed,#a855f7);color:#fff;font-weight:700;padding:3px 12px;border-radius:20px;font-size:12px; }
+  .impact-pill { background:#fff;border:2px solid #0053e2;color:#0053e2;font-weight:700;padding:4px 14px;border-radius:20px;font-size:12px; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur border-b border-gray-100 shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <span class="text-2xl">🥬</span>
+      <span class="font-bold text-blue-700">Kenneth Reyna <span class="text-gray-400 font-normal">· Demand Planning Manager / Inventory Management · Walmart Canada</span></span>
+    </div>
+    <div class="hidden md:flex gap-6 text-sm font-semibold text-gray-600">
+      <a href="#impact"   class="hover:text-blue-600 transition">Impact</a>
+      <a href="#projects" class="hover:text-blue-600 transition">Tools</a>
+      <a href="#skills"   class="hover:text-blue-600 transition">Skills</a>
+      <a href="#contact"  class="hover:text-blue-600 transition">Contact</a>
+    </div>
+    <span class="claude-badge">✦ Built with Claude</span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="gradient-hero min-h-screen flex items-center pt-16">
+  <div class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div class="fade-up">
+      <div class="flex flex-wrap items-center gap-2 mb-5">
+        <span class="badge-live">● ACTIVE</span>
+        <span class="text-blue-200 text-sm">Demand Planning Manager / Inventory Management · Walmart Canada</span>
+      </div>
+      <h1 class="text-5xl md:text-6xl font-black text-white leading-tight mb-5">
+        Kenneth<br>
+        <span style="color:#ffc220">Automates</span><br>
+        <span class="text-blue-200">What Others</span><br>
+        <span class="text-white">Do Manually.</span>
+      </h1>
+      <p class="text-blue-100 text-lg mb-6 leading-relaxed">
+        80+ Python scripts. 10 daily automated tasks. <strong class="text-yellow-300">10–15 hours saved every single week.</strong>
+        From live promo tracking to Monday morning diagnostics — if it can be automated, Kenneth has already automated it.
+      </p>
+      <div class="flex flex-wrap gap-3 mb-6">
+        <a href="#projects" class="bg-yellow-400 text-gray-900 font-bold px-6 py-3 rounded-lg hover:bg-yellow-300 transition">
+          See the Tools ↓
+        </a>
+        <a href="#contact" class="border border-white/40 text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition">
+          Get in Touch
+        </a>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <span class="impact-pill">⚡ 45 min → 3 sec (PromoIQ)</span>
+        <span class="impact-pill">🤖 10 daily auto-tasks</span>
+        <span class="impact-pill">📊 13M+ rows processed</span>
+      </div>
+    </div>
+    <div class="hidden md:block fade-up">
+      <div class="bg-gray-900 rounded-2xl p-6 glow font-mono text-sm leading-relaxed">
+        <div class="flex gap-2 mb-4">
+          <span class="w-3 h-3 rounded-full bg-red-500"></span>
+          <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+          <span class="w-3 h-3 rounded-full bg-green-500"></span>
+          <span class="text-gray-500 text-xs ml-2">daily_runner.py</span>
+        </div>
+        <div class="text-green-400">$ python scripts/daily_runner.py --task 1 7</div>
+        <div class="text-gray-400 mt-1">[07:51] Task 1: Instock by Category/Region...</div>
+        <div class="text-gray-300">  → 150,000 rows processed ✓</div>
+        <div class="text-gray-400">[07:52] Task 7: Fresh KPI Report...</div>
+        <div class="text-yellow-300">  → 7 sheets built in 5 seconds ✓</div>
+        <div class="text-gray-400">[07:52] Task 8: Waste Scorecard...</div>
+        <div class="text-gray-300">  → D94 waste flagged by category ✓</div>
+        <div class="text-green-400 mt-2">✅ Daily pipeline complete. 8:52 AM.</div>
+        <div class="text-gray-500 text-xs mt-3">── PromoIQ ──────────────────────────</div>
+        <div class="text-green-400">$ python PromoIQ/run_promo_iq.py</div>
+        <div class="text-gray-300">  Wk16-2026 · 3CT RNBW PEP SWEET</div>
+        <div class="text-gray-300">  7 historical weeks loaded (price-weighted)</div>
+        <div class="text-yellow-300">  Benchmark: 2,847,234 units · ON: $0.44</div>
+        <div class="text-green-400">✅ Word doc ready in 3 seconds.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STATS -->
+<section id="impact" class="bg-white py-20 border-b border-gray-100">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="text-center text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">By the numbers</p>
+    <h2 class="section-title text-center mb-4">Real Automation. Real Time Saved.</h2>
+    <p class="text-center text-gray-500 mb-12 max-w-2xl mx-auto">Every number below is from production tools running inside Walmart Canada's D94 Produce team right now.</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-10">
+      <div class="text-center">
+        <div class="stat-num">80+</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">Python scripts written</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">10</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">Daily automated tasks</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">15h</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">Saved every single week</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">3s</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">PromoIQ runtime (was 45 min)</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">13M+</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">Rows streamed & processed</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">71</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">R4 stores analyzed</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">26</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">Weeks of sales history</div>
+      </div>
+      <div class="text-center">
+        <div class="stat-num">90</div>
+        <div class="text-gray-500 text-sm mt-1 font-medium">D94 categories monitored daily</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="projects" class="py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Tools & Automation</p>
+    <h2 class="section-title mb-2">Built From Scratch. Running in Production.</h2>
+    <p class="text-gray-500 mb-12">Every tool below replaces hours of manual work — designed, coded, and shipped by Kenneth.</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Daily Automation Runner -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">🤖</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">DAILY</span>
+          <span class="text-xs text-gray-400">Automation Pipeline</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Daily Automation Runner</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          One command. 10 tasks. Every morning before 9 AM. Runs instock reports, Fresh KPI, waste scorecard, safety stock, store summaries and more — automatically. What used to take 20 minutes in Excel now runs in 90 seconds.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Task Scheduler</span>
+          <span class="tag">150K rows/run</span>
+          <span class="tag-green">10 tasks automated</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          ⚡ 90s runtime · 10–15 hrs saved/week · Zero manual work
+        </div>
+      </div>
+
+      <!-- PromoIQ -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">🧠</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">WEEKLY</span>
+          <span class="text-xs text-gray-400">Forecast Intelligence</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">PromoIQ</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Price-weighted promo sell-through forecasting engine. Reads historical promo data in any format, weights past weeks by price similarity, and outputs Conservative / Benchmark / Uplift scenarios by province in a Word doc. Replaced 45 minutes of manual analysis with a 3-second run.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Price-Weighted Model</span>
+          <span class="tag">python-docx</span>
+          <span class="tag-spark">45 min → 3 sec</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          📊 7+ promo weeks in history · 8 provinces · Auto-format parser
+        </div>
+      </div>
+
+      <!-- Promo Projection Tool -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">📈</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">LIVE PROMO</span>
+          <span class="text-xs text-gray-400">In-Flight Tracking</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Promo Projection Tool</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Tracks live promo weeks in real-time using day-of-week weights and a capped scale factor (2×). Takes actual sales from elapsed days and projects remaining days forward — by region. Flags ON TRACK / CLOSE / AT RISK before it's too late to act. Catches issues on Tuesday, not Saturday.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Day-Weight Model</span>
+          <span class="tag">Excel (4 sheets)</span>
+          <span class="tag-red">AT RISK early warning</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          🗓️ Daily during promo week · Region-level gap-to-plan · Auto-colour coded
+        </div>
+      </div>
+
+      <!-- Meeting Problem Categories -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">📋</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">MONDAY</span>
+          <span class="text-xs text-gray-400">Meeting Prep</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Meeting Problem Categories Tool</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Runs every Monday morning. Auto-reads the Fresh KPI file, finds every D94 category below 95% instock, diagnoses the root cause (vendor failure vs. flow plan vs. allocation), and recommends a specific action. Kenneth walks into the weekly meeting already knowing exactly what to say.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Root Cause Logic</span>
+          <span class="tag">Excel Export</span>
+          <span class="tag-spark">10 cats auto-diagnosed</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          🏪 Per-category action items · Fill rate + DOH + regional flags
+        </div>
+      </div>
+
+      <!-- Fresh Morning Brief -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">☀️</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">DAILY</span>
+          <span class="text-xs text-gray-400">FastAPI Web App</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Fresh Morning Brief</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          A full FastAPI web application that auto-generates a D94 fresh produce morning brief each day — instock trends, fill rate alerts, DOH flags, and category summaries. Scheduled via Windows Task Scheduler and served locally. Opens in the browser every morning, ready before the first meeting.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">FastAPI</span>
+          <span class="tag">Python</span>
+          <span class="tag">Task Scheduler</span>
+          <span class="tag-green">Full web app</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          🌐 Local server · Auto-refresh · HTML dashboard · D94 produce focus
+        </div>
+      </div>
+
+      <!-- Cannibalization Analysis -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">🔬</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">LIVE</span>
+          <span class="text-xs text-gray-400">Strategic Analysis</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Cannibalization Analysis Tool</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Detects when new item introductions or promo pricing cannibalizes sales from existing SKUs in the same category. Quantifies the halo and cannibalization effect at store and region level. Used to make smarter range and promo decisions across D94.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Sales Analytics</span>
+          <span class="tag">BigQuery</span>
+          <span class="tag-spark">Range Strategy</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          📦 42.6KB script · Store + region level · Category-wide impact view
+        </div>
+      </div>
+
+      <!-- Waste Root Cause Analysis -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">🗑️</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">LIVE</span>
+          <span class="text-xs text-gray-400">P&L Impact</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Waste Root Cause Analysis</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Automated fresh waste scorecard with root cause diagnosis. Flags categories exceeding waste thresholds, identifies whether the driver is forecast error, overstock, or supply chain timing. Directly tied to P&L — reducing waste = margin improvement.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Excel Scorecard</span>
+          <span class="tag">.bat launcher</span>
+          <span class="tag-red">P&L Impact</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          💰 Category-level waste flags · Root cause logic · Batch launcher
+        </div>
+      </div>
+
+      <!-- Bottom Stores Tool -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">🏪</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">LIVE</span>
+          <span class="text-xs text-gray-400">Store Operations</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">Bottom Stores Tool</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Identifies the lowest-performing stores by instock % across D94 categories. Surfaces specific items causing the drag, vendor fill rates per store, and suggested actions. Used to generate targeted store action plans for regional teams.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">Python</span>
+          <span class="tag">Store-Level Analysis</span>
+          <span class="tag">Action Plans</span>
+          <span class="tag-spark">Regional focus</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          🔎 Store-item level drill-down · Vendor fill rate · Exportable action plans
+        </div>
+      </div>
+
+      <!-- BigQuery Forecast Pipeline -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 card-hover">
+        <div class="text-3xl mb-3">🔍</div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="badge-live">LIVE</span>
+          <span class="text-xs text-gray-400">BigQuery · SQL</span>
+        </div>
+        <h3 class="font-bold text-lg text-gray-900 mb-2">BigQuery Forecast Pipeline</h3>
+        <p class="text-gray-500 text-sm mb-4 leading-relaxed">
+          Complex multi-CTE BigQuery SQL pipelines that compute daily store-level forecasts using allocation calendar repeat-pattern logic. Built and maintained for multiple CIDs across promo and baseline weeks. Feeds directly into planning decisions.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="tag">BigQuery SQL</span>
+          <span class="tag">Multi-CTE</span>
+          <span class="tag">Alloc Calendar</span>
+          <span class="tag-spark">Daily FCST by store</span>
+        </div>
+        <div class="text-xs text-gray-400 border-t pt-3">
+          📅 Store × Item × Day granularity · Wk 16–17 ready · Repeat-pattern fallback
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Tech Stack</p>
+    <h2 class="section-title mb-12">What Kenneth Works With</h2>
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <div>
+        <h3 class="font-bold text-gray-900 mb-5 flex items-center gap-2">
+          <span class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center">🐍</span>
+          Languages & Data
+        </h3>
+        <ul class="space-y-4">
+          <li>
+            <div class="flex justify-between text-sm mb-1"><span class="font-medium">Python</span><span class="text-gray-400">Expert</span></div>
+            <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-blue-600 h-2 rounded-full" style="width:97%"></div></div>
+          </li>
+          <li>
+            <div class="flex justify-between text-sm mb-1"><span class="font-medium">BigQuery SQL</span><span class="text-gray-400">Advanced</span></div>
+            <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-blue-600 h-2 rounded-full" style="width:90%"></div></div>
+          </li>
+          <li>
+            <div class="flex justify-between text-sm mb-1"><span class="font-medium">Excel / VBA / xlsb</span><span class="text-gray-400">Expert</span></div>
+            <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-blue-600 h-2 rounded-full" style="width:95%"></div></div>
+          </li>
+          <li>
+            <div class="flex justify-between text-sm mb-1"><span class="font-medium">HTML / CSS / JS</span><span class="text-gray-400">Proficient</span></div>
+            <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-blue-600 h-2 rounded-full" style="width:80%"></div></div>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-gray-900 mb-5 flex items-center gap-2">
+          <span class="w-8 h-8 bg-yellow-100 rounded-lg flex items-center justify-center">📦</span>
+          Libraries & Tools
+        </h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tag">FastAPI</span><span class="tag">pandas</span>
+          <span class="tag">pyxlsb</span><span class="tag">openpyxl</span>
+          <span class="tag">python-docx</span><span class="tag">Chart.js</span>
+          <span class="tag">Tailwind CSS</span><span class="tag">HTMX</span>
+          <span class="tag">csv streaming</span><span class="tag">Task Scheduler</span>
+          <span class="tag">PowerShell</span><span class="tag">Git</span>
+          <span class="tag">Claude AI</span><span class="tag">Code Puppy 🐾</span>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-gray-900 mb-5 flex items-center gap-2">
+          <span class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center">🏪</span>
+          Walmart Domain Expertise
+        </h3>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> D94 Fresh Produce — full category</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Promo forecasting & sell-through</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Regional instock analysis (R1–R4)</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Allocation calendar & GRS logic</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Fill rate & DOH optimization</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Fresh waste root cause analysis</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Safety stock modelling</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Store-level action planning</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> Cannibalization & range strategy</li>
+          <li class="flex items-center gap-2"><span class="text-green-500 font-bold">✓</span> BigQuery · wmt-edw-prod</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILT WITH CLAUDE -->
+<section class="py-20 gradient-card">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <div class="text-5xl mb-5">✦</div>
+    <h2 class="text-3xl font-black text-white mb-4">
+      Built with <span style="color:#ffc220">Claude</span> & Code Puppy
+    </h2>
+    <p class="text-blue-100 text-lg leading-relaxed mb-8">
+      This portfolio — and the tools inside it — were built collaboratively using
+      <strong class="text-yellow-300">Claude (Anthropic)</strong> via
+      <strong class="text-yellow-300">Code Puppy</strong>, Walmart's AI coding agent.
+      Kenneth brings deep D94 produce expertise and sharp business instincts.
+      Claude brings the code. The results speak for themselves.
+    </p>
+    <div class="grid md:grid-cols-3 gap-5 text-left mt-8">
+      <div class="bg-white/10 rounded-xl p-5">
+        <div class="text-2xl mb-2">⚡</div>
+        <h4 class="font-bold text-white mb-1">Ship in Minutes</h4>
+        <p class="text-blue-200 text-sm">From idea to production-ready tool — same session.</p>
+      </div>
+      <div class="bg-white/10 rounded-xl p-5">
+        <div class="text-2xl mb-2">🎯</div>
+        <h4 class="font-bold text-white mb-1">Domain-First</h4>
+        <p class="text-blue-200 text-sm">Every tool built around real Walmart Canada produce workflows.</p>
+      </div>
+      <div class="bg-white/10 rounded-xl p-5">
+        <div class="text-2xl mb-2">📤</div>
+        <h4 class="font-bold text-white mb-1">Always Shareable</h4>
+        <p class="text-blue-200 text-sm">Reports published via puppy.walmart.com — one link to share.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 bg-gray-50">
+  <div class="max-w-2xl mx-auto px-6 text-center">
+    <div class="text-4xl mb-4">👋</div>
+    <h2 class="section-title mb-4">Let's Connect</h2>
+    <p class="text-gray-500 mb-8">
+      Want to see a demo? Have a data problem that needs automating? Reach out — Kenneth loves this stuff.
+    </p>
+    <div class="bg-white rounded-2xl border border-gray-100 p-8 text-left space-y-5 shadow-sm">
+      <div class="flex items-center gap-4">
+        <span class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center text-lg">👤</span>
+        <div>
+          <div class="text-xs text-gray-400 uppercase tracking-wide">Name</div>
+          <div class="font-bold text-gray-900 text-lg">Kenneth Reyna</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center text-lg">📧</span>
+        <div>
+          <div class="text-xs text-gray-400 uppercase tracking-wide">Email</div>
+          <a href="mailto:kenneth_reyna@walmart.ca" class="font-bold text-blue-600 hover:underline text-lg">kenneth_reyna@walmart.ca</a>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center text-lg">🏢</span>
+        <div>
+          <div class="text-xs text-gray-400 uppercase tracking-wide">Role</div>
+          <div class="font-bold text-gray-900">Demand Planning Manager / Inventory Management</div>
+          <div class="text-gray-500 text-sm">Walmart Canada</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <span class="w-10 h-10 bg-purple-50 rounded-lg flex items-center justify-center text-lg">✦</span>
+        <div>
+          <div class="text-xs text-gray-400 uppercase tracking-wide">Built with</div>
+          <div class="font-bold text-gray-900">Claude (Anthropic) via Code Puppy · puppy.walmart.com</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm">
+  <div class="flex items-center justify-center gap-2 mb-2">
+    <span class="text-xl">🥬</span>
+    <span class="text-white font-bold">Kenneth Reyna — D94 Automation Portfolio</span>
+  </div>
+  <p>Built with <span class="text-purple-400 font-bold">Claude</span> &amp; <span class="text-yellow-400 font-bold">Code Puppy 🐾</span> · Walmart Canada · April 2026</p>
+  <p class="mt-1 text-xs text-gray-600">Internal use only. All data is Walmart Canada proprietary.</p>
+</footer>
+
+</body>
+</html>
